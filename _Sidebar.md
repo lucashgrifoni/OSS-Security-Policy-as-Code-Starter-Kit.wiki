@@ -2,7 +2,7 @@
 
 ### 🛡️ OSS Policy Kit
 
-`v10.0.5` · maintenance
+`v10.0.22` · maintenance
 
 </div>
 

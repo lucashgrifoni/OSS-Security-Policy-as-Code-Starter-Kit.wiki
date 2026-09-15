@@ -13,7 +13,7 @@
 
 | 📦 Release | 🎯 Profiles | 🔍 Controls | ⌨️ Commands | 🐍 Python |
 |:---:|:---:|:---:|:---:|:---:|
-| **v10.0.5** | **56** | **222** | **23** | **3.12+** |
+| **v10.0.22** | **56** | **222** | **23** | **3.12+** |
 
 [**Quickstart**](#-three-minutes-to-a-working-gate) · [**Limits**](#-what-it-will-not-do) · [**Profiles**](#-pick-a-starting-profile) · [**Contracts**](#-contracts-you-can-pin) · [**Repository**](https://github.com/lucashgrifoni/OSS-Security-Policy-as-Code-Starter-Kit)
 
